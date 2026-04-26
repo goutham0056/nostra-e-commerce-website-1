@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <h2>Nostra</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">New Arrival</a></li>
+            <li><a href="#">Most Wanted</a></li>
+            <li><a href="#">Collections</a></li>
+            <li><a href="contactus.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN -->
+    <div class="collection-container">
+
+        <!-- SIDEBAR -->
+        <div class="sidebar">
+
+            <h3>Occasion</h3>
+            <label><input type="checkbox" value="summer" onclick="filter()"> Summer</label>
+            <label><input type="checkbox" value="party" onclick="filter()"> Party</label>
+            <label><input type="checkbox" value="beach" onclick="filter()"> Beach</label>
+
+            <h3>Colors</h3>
+            <label><input type="checkbox" value="red" onclick="filter()"> Red</label>
+            <label><input type="checkbox" value="blue" onclick="filter()"> Blue</label>
+            <label><input type="checkbox" value="white" onclick="filter()"> White</label>
+            <label><input type="checkbox" value="green" onclick="filter()"> Green</label>
+
+        </div>
+
+        <!-- PRODUCTS -->
+        <div class="products-area">
+
+            <!-- SEARCH -->
+            <div class="search-box">
+                <input type="text" id="search" placeholder="Search..." onkeyup="searchProduct()">
+                <i class="ri-search-line"></i>
+            </div>
+
+            <div class="products" id="productList">
+
+                <!-- ITEM -->
+                <div class="card" data-name="summer shirt" data-category="summer green">
+                    <img src="./images/17.jpg">
+                    <h4>Floral Summer Shirt</h4>
+                    <p>₹2200</p>
+                </div>
+
+                <div class="card" data-name="party shirt" data-category="party red">
+                    <img src="./images/18.jpg">
+                    <h4>Party Floral Shirt</h4>
+                    <p>₹1800</p>
+                </div>
+
+                <div class="card" data-name="beach shirt" data-category="beach blue">
+                    <img src="./images/19.jpg">
+                    <h4>Beach Shirt</h4>
+                    <p>₹2000</p>
+                </div>
+
+                <div class="card" data-name="casual shirt" data-category="summer white">
+                    <img src="./images/20.jpg">
+                    <h4>Casual Shirt</h4>
+                    <p>₹1500</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
